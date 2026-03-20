@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: rgb(187, 176, 197);
+}
+
+/* container */
+.container {
+    display: flex;
+}
+
+/* sidebar */
+.sidebar {
+    width: 220px;
+    background-color: rgb(132, 75, 84);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.sidebar img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10%;
+}
+
+.sidebar h1 {
+    font-size: 20px;
+}
+
+.sidebar p {
+    font-size: 15px;
+}
+
+/* content */
+.content {
+    padding: 60px;
+}
+
+/* sections */
+section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    border-bottom: 1px solid black;
+}
+
+/* skills */
+.skills {
+    margin-left: 20px;
+}
